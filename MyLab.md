@@ -6,4 +6,4 @@ This wiki Page guides you how i am managing my github account.On the top level<b
    * Helloworld program was taken from [link](http://jonathanmh.com/golang-unit-testing-for-absolute-beginners/)
 
 **References**:
-* [Wiki Tips and Tricks](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [Wiki Tips and Tricks](https://guides.github.com/features/mastering-markdown/)
